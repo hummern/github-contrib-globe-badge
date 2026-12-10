@@ -1,7 +1,7 @@
 {
   "user": "hummern",
-  "generatedAt": "2026-12-09T08:35:13.300Z",
-  "totalCommits": 390,
+  "generatedAt": "2026-12-10T12:05:16.010Z",
+  "totalCommits": 400,
   "totalPullRequests": 58,
   "markers": [
     {
@@ -10,7 +10,7 @@
         59.9685301,
         10.4690248
       ],
-      "commits": 367,
+      "commits": 377,
       "pullRequests": 40,
       "owners": [
         "turbolego"
@@ -23,6 +23,10 @@
         {
           "name": "GuessTheSongYear",
           "url": "https://github.com/turbolego/GuessTheSongYear"
+        },
+        {
+          "name": "HarryHandel",
+          "url": "https://github.com/turbolego/HarryHandel"
         },
         {
           "name": "HololensAirplaneViewer",
