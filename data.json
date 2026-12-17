@@ -1,6 +1,6 @@
 {
   "user": "hummern",
-  "generatedAt": "2026-12-16T10:36:29.542Z",
+  "generatedAt": "2026-12-17T03:54:20.600Z",
   "totalCommits": 433,
   "totalPullRequests": 70,
   "markers": [
@@ -11,7 +11,7 @@
         10.4690248
       ],
       "commits": 410,
-      "pullRequests": 52,
+      "pullRequests": 53,
       "owners": [
         "turbolego"
       ],
@@ -55,6 +55,10 @@
         {
           "name": "Tilgjengelighet-WMS-OpenLayers",
           "url": "https://github.com/turbolego/Tilgjengelighet-WMS-OpenLayers"
+        },
+        {
+          "name": "gul-bil-bluesky",
+          "url": "https://github.com/turbolego/gul-bil-bluesky"
         },
         {
           "name": "hololens",
@@ -101,7 +105,7 @@
         8.7876653
       ],
       "commits": 13,
-      "pullRequests": 1,
+      "pullRequests": 0,
       "owners": [
         "GULBILBOT"
       ],
