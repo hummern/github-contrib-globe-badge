@@ -1,8 +1,8 @@
 {
   "user": "hummern",
-  "generatedAt": "2026-12-19T03:04:57.906Z",
-  "totalCommits": 433,
-  "totalPullRequests": 70,
+  "generatedAt": "2026-12-20T02:50:15.516Z",
+  "totalCommits": 434,
+  "totalPullRequests": 71,
   "markers": [
     {
       "countryCode": "NO",
@@ -10,8 +10,8 @@
         59.9685301,
         10.4690248
       ],
-      "commits": 410,
-      "pullRequests": 53,
+      "commits": 411,
+      "pullRequests": 54,
       "owners": [
         "turbolego"
       ],
@@ -47,6 +47,10 @@
         {
           "name": "HololensSatelliteViewer",
           "url": "https://github.com/turbolego/HololensSatelliteViewer"
+        },
+        {
+          "name": "PlogNorgeBluesky",
+          "url": "https://github.com/turbolego/PlogNorgeBluesky"
         },
         {
           "name": "RullUt",
