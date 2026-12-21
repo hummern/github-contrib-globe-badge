@@ -1,8 +1,8 @@
 {
   "user": "hummern",
-  "generatedAt": "2026-12-20T02:50:15.516Z",
-  "totalCommits": 434,
-  "totalPullRequests": 71,
+  "generatedAt": "2026-12-21T03:07:38.773Z",
+  "totalCommits": 444,
+  "totalPullRequests": 72,
   "markers": [
     {
       "countryCode": "NO",
@@ -10,8 +10,8 @@
         59.9685301,
         10.4690248
       ],
-      "commits": 411,
-      "pullRequests": 54,
+      "commits": 421,
+      "pullRequests": 57,
       "owners": [
         "turbolego"
       ],
@@ -75,6 +75,10 @@
         {
           "name": "kev-wcag",
           "url": "https://github.com/turbolego/kev-wcag"
+        },
+        {
+          "name": "lommedalen-nordlys-bluesky",
+          "url": "https://github.com/turbolego/lommedalen-nordlys-bluesky"
         },
         {
           "name": "mimik",
